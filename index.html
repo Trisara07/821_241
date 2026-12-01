@@ -1,12 +1,92 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Page Title</title>
+<meta charset="UTF-8">
+ <title>Create an account</title>
 </head>
 <body>
-
-<h1>This is a Heading</h1>
-<p>This is a paragraph.</p>
+    <table width="100%" border="0">
+    <tr>
+    <td><h2>BORIS FX</h2></td>
+    <td align="right">
+    <button type="button">Buy Now</button>
+    <button type="button">☰</button>
+    </td>
+    </tr>
+    </table>
+    <hr>
+    <p><a href="#">Home</a> &gt; <a href="#">Account</a> &gt; Login</p>
+    <table align="center" border="1" cellpadding="20" cellspacing="0" width="420">
+    <tr>
+    <td>
+    <button type="button">←</button>
+    <h1 align="center">Create an account</h1>
+    <form>     
+    <table width="100%" border="0" cellpadding="4">
+    <tr>
+    <td>
+    <label for="fname">First Name</label><br>
+    <input type="text" id="fname" name="fname">
+    </td>
+     <td>
+     <label for="lname">Last Name</label><br>
+    <input type="text" id="lname" name="lname">
+     </td>
+    </tr>
+    </table>
+    <br>       
+    <label>Date of Birth</label><br>
+    <select name="day">
+    <option value="">-- Day --</option>
+    <option value="1">1</option>
+    <option value="2">2</option>
+    <option value="3">3</option>
+    </select>
+    <select name="month">
+    <option value="">-- Month --</option>
+    <option value="1">January</option>
+    <option value="2">February</option>
+    <option value="3">March</option>
+    </select>
+    <select name="year">
+     <option value="">-- Year --</option>
+     <option value="2000">2000</option>
+    <option value="2001">2001</option>
+    <option value="2002">2002</option>
+    </select>
+    <br><br>
+    <table width="100%" border="0" cellpadding="4">
+    <tr valign="top">
+    <td>
+    <label for="pwd">Password</label><br>
+    <input type="password" id="pwd" name="pwd"><br>
+    <small>
+    At least one lowercase letter,<br>
+    one uppercase letter,<br>
+     one number and one symbol<br>
+    such as ! # $ % or &amp;.
+    </small>
+    </td>
+    <td>
+    <label for="cpwd">Confirm Password</label><br>
+    <input type="password" id="cpwd" name="cpwd">
+    </td>
+    </tr>
+    </table>
+    <br>
+    <label for="country">Country</label><br>
+    <select id="country" name="country">
+    <option value="">-- Select a Country --</option>
+    <option value="th">Thailand</option>
+    <option value="us">United States</option>
+    <option value="jp">Japan</option>
+    </select>
+    <br><br>
+    <button type="submit">Create Account</button>
+    </form>
+    </td>
+    </tr>
+    </table>
 
 </body>
 </html>
